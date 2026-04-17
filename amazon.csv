@@ -1,0 +1,69 @@
+Title:
+"Average Discount Percentage by Actual Price (Products Above ?24,999)"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Filtering Steps:
+
+1. Insert a Donut Chart.
+
+2. Drag discount_percentage to Values and set aggregation to Average.
+
+3. Drag actual_price to Legend.
+
+"4. In the Filters pane, drag actual_price into Filters on this visual."
+
+5. Select Advanced filtering and set condition: is greater than 24999.
+
+6. Click Apply filter.
+
+"7. Rename the visual title to Average Discount Percentage by Actual Price (Products Above ?24,999)."
+
+
+
+Analysis:
+"This donut chart represents the average discount percentage for products priced above ?24,999. Each segment corresponds to a product price category, showing how discounts are distributed among premium-priced items."
+
+
+
+Insights:
+
+Most high-priced products receive moderate discounts ranging between 25% and 50%.
+
+Only a few premium products offer higher discounts.
+
+"Discount distribution is spread across many price points, indicating limited aggressive promotions for costly items."
+
+Retailers rely more on brand value and product quality rather than heavy discounting for premium products.
